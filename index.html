@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciudadanía Digital 15: Vidar</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <header>
+        <h1><span class="book-icon">🧑‍💻</span> <strong>Ciudadanía Digital Misión 15:Vidar</strong></h1>
+        <div class="header-widgets">
+            <div class="timer-container">
+                <span id="timer">⏱️ 00:00</span>
+                <button id="startStop">Start</button>
+                <button id="reset">Reset</button>
+            </div>
+            <div class="theme-toggle">
+                <i class="fas fa-sun"></i>
+                <label class="switch">
+                    <input type="checkbox" id="theme-toggle-input">
+                    <span class="slider round"></span>
+                </label>
+                <i class="fas fa-moon"></i>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <aside class="activity-list">
+            <h2>Actividades</h2>
+            <ul>
+                <li><a href="#activity-0">👁️</a></li>
+                <li><a href="#activity-1">1</a></li>
+                <li><a href="#activity-2">2</a></li>
+                <li><a href="#activity-3">3</a></li>
+                <li><a href="#activity-4">4</a></li>
+            </ul>
+
+            <div class="sidebar-info">
+                <p>💡 Cada actividad está cuidadosamente diseñada para involucrar a los estudiantes.</p>
+                <p>⏱️ Se proporcionan estimaciones de tiempo para cada actividad para ayudarle a mantener el rumbo.</p>
+            </div>
+        </aside>
+
+        <main class="content">
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+
+            <button id="toggle-dialogues">Mostrar todos los diálogos</button>
+
+            <!-- SECCIÓN "DE UN VISTAZO" (ANTES ACTIVITY-0) -->
+            <div class="activity-card" id="activity-0">
+                <h2><span class="book-icon">📝</span> De un Vistazo: Sesión Gnius</h2>
+                <p class="overview-subtitle">Resumen rápido de objetivos, materiales y preparación para el facilitador.</p>
+                <div class="overview-table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 50%;">Objetivos, Tácticas y Entregable</th>
+                                <th style="width: 50%;">Materiales Específicos y Preparación Previa</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <strong>Objetivos:</strong>
+                                    <ul>
+                                        <li>Comprender cómo la IA analiza huellas digitales en procesos de selección y desarrollar una identidad digital consciente, ética y profesional.</li>
+                                        <li>Analizar la huella digital como espejo profesional.</li>
+                                        <li>Discutir la ética y transparencia en el uso de IA para selección de personal.</li>
+                                        <li>Debatir los derechos digitales ante sistemas de perfilado automatizado.</li>
+                                    </ul>
+                                    <strong>Secuencia de Clase:</strong>
+                                    <ul>
+                                        <li><strong class="tactic-highlight">Recuerdo Relámpago</strong></li>
+                                        <li><strong class="tactic-highlight">Conexión Ada</strong></li>
+                                        <li><strong class="tactic-highlight">Challenge Express</strong></li>
+                                        <li><strong class="tactic-highlight">Ticket de Salida/Tweet de Aprendizaje</strong></li>
+                                    </ul>
+                                    <strong>Entregable Clave:</strong>
+                                    <ul>
+                                        <li>Argumentos estructurados para un Debate Oxford sobre el "Derecho al Olvido", defendiendo la postura de la empresa o de la candidata.</li>
+                                        <li>"Tweet de Aprendizaje" individual con una máxima personal sobre la gestión de la identidad y los derechos digitales.</li>
+                                    </ul>
+                                </td>
+                                <td>
+                                    <strong>Materiales Específicos:</strong>
+                                    <ul>
+                                        <li>Proyector o pantalla interactiva.</li>
+                                        <li>Conexión a internet estable.</li>
+                                        <li>Chat de "Ada" activo y funcionando.</li>
+                                        <li>Presentación de diapositivas.</li>
+                                        <li>Cuadernos u hojas para escribir.</li>
+                                    </ul>
+                                    <strong>Preparación Previa para ESTA Sesión:</strong>
+                                    <ol>
+                                        <li><strong>Revisión de Misión (Interna):</strong>
+                                            <ul>
+                                                <li>Verificar conexión a internet.</li>
+                                                <li>Asegurar disponibilidad y carga de los dispositivos físicos (ej. tabletas, ordenadores).</li>
+                                                <li>Tener la presentación de diapositivas lista y en orden.</li>
+                                                <li>Probar el chat "Ada" para asegurar su operatividad.</li>
+                                            </ul>
+                                        </li>
+                                        <li><strong>Familiarización:</strong> Revisar el flujo de la sesión, los diálogos sugeridos y los tiempos de cada actividad.</li>
+                                    </ol>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <!-- FIN DE LA SECCIÓN "DE UN VISTAZO" -->
+
+            <div class="activity-card" id="activity-1">
+                <h2>⚡ Actividad 1: Recuerdo Relámpago ⏰ 5 minutos</h2>
+                <p>Activar el pensamiento analítico sobre las estrategias de optimización de perfil de la misión anterior.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Recuerdo Relámpago ⏰ 3 minutos</h3>
+                            <p>Revisar diapositiva 2. Recuerdo Relámpago: ¿Cuál sobra?</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Vamos a empezar con una prueba de enfoque estratégico. Les presentaré cuatro acciones para optimizar un perfil digital. Tres son movimientos estratégicos, uno es un error táctico. Las acciones son:1. Identificar Palabras Clave, 2. Potenciar Activos Ocultos, 3. Eliminar todo lo que no sea profesional, 4. Gestionar Banderas Rojas.¿Cuál sobra y por qué? La clave está en la sutileza.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Recuerdo Relámpago ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 3. Conexión con la nueva misión.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Correcto, la 3 sobra. 'Eliminar todo lo que no sea profesional' crea un perfil robótico y poco auténtico. La estrategia es gestionar, no aniquilar. En la misión pasada, aprendimos cómo optimizar nuestros perfiles para los algoritmos. Hoy, damos un paso atrás para hacer una pregunta más profunda y fundamental: ¿Es ético que lo hagan? ¿Qué derechos tenemos frente a estos sistemas de juicio automatizados?”</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-2">
+                <h2>⚡ Actividad 2: Conexión Ada ⏰ 20 minutos</h2>
+                <p>Fomentar una interacción autónoma y reflexiva con la plataforma, siguiendo el protocolo de comunicación.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Conexión Ada ⏰ 1 minutos</h3>
+                            <p>Revisar diapositiva 4. Conexión Ada: Misión Vidar.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Conéctense. Inicien saludando a Ada. Cuando les solicitan qué misión van a desbloquear, la clave es: Misión Vidar. 🛡️ Ada los va a enfrentar con el dilema ético del perfilado profesional. Explorarán los límites de la transparencia y sus derechos como candidatos en un mundo donde una IA puede decidir su futuro basándose en un meme que compartieron hace años.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Conexión Ada ⏰ 19 minutos</h3>
+                            <p>Revisar diapositiva 5. Temporizador 20 min.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-3">
+                <h2>⚡ Actividad 3: Challenge Express ⏰ 10 minutos</h2>
+                <p>Presentar un dilema ético sobre los límites del perfilado automatizado para activar el debate y la construcción de argumentos.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Challenge Express ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 6. Challenge Express: El Tribunal de Ética Laboral - El Caso del "Derecho al Olvido".</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Bienvenidos al Tribunal de Ética Laboral. Tenemos un caso que definirá el futuro de la contratación. Una empresa de tecnología de alto perfil utilizó una IA para descartar a una candidata brillante a un puesto de liderazgo. ¿La razón? El algoritmo descubrió y marcó como 'bandera roja' un blog que la candidata escribió a los 17 años donde criticaba duramente a la industria tecnológica. El blog ya no refleja sus ideas actuales, pero la IA lo usó para perfilarla como 'no alineada con la cultura de la empresa'.<br>Su misión como tribunal: debatir y emitir un veredicto sobre una pregunta fundamental:¿Tiene una persona el derecho a que su pasado digital no sea usado en su contra profesionalmente?”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Challenge Express ⏰ 5 minutos</h3>
+                            <p>Revisar diapositiva 7. Acción: Preparación de Argumentos para el Debate Oxford.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Vamos a dividir la sala. La mitad de ustedes será la Defensa de la Empresa, la otra mitad, la Defensa de la Candidata. <br>
+                                 <ol>
+                                    <li><strong>Equipo Empresa:</strong> Preparen sus argumentos. ¿Por qué es válido y hasta necesario que una empresa utilice toda la información pública disponible para evaluar el riesgo y la compatibilidad cultural? ¿La libertad de expresión no implica también la responsabilidad por lo expresado?</li> 
+                                    <li><strong>Equipo Candidata:</strong> Preparen los suyos. ¿Por qué el contexto temporal es crucial? ¿Una persona tiene derecho a evolucionar y no ser encadenada a una versión obsoleta de sí misma? ¿Dónde queda el derecho a la segunda oportunidad?</li> 
+                                 </ol>
+                                 Tienen 5 minutos para construir sus dos argumentos más potentes. No defiendan su opinión personal, defiendan la postura que les fue asignada.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: Challenge Express ⏰ 3 minutos</h3>
+                            <p>Revisar diapositiva 8. Acción: El Debate.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Inicia el debate. El equipo que defiende a la empresa presenta su primer argumento. Un minuto. Luego, el equipo que defiende a la candidata presenta el suyo. Un minuto. Escuchen atentamente el argumento del contrario. En la segunda ronda, pueden usar su segundo argumento o una refutación directa al otro equipo. La calidad del argumento es lo que cuenta."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-4">
+                <h2>⚡ Actividad 4: Ticket de Salida/Tweet de Aprendizaje ⏰ 5 minutos</h2>
+                <p>Destilar el aprendizaje en un principio personal sobre la gestión de la identidad y los derechos digitales.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Ticket de Salida/Tweet de Aprendizaje ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 9. Ticket de Salida: Tweet de Aprendizaje.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Para concluir, vamos a sintetizar este complejo debate en una máxima personal. Redacten un tweet que refleje su postura final sobre este dilema.<br> 📣Ejemplo del maestro: Mi huella digital es parte de mi historia, no una sentencia perpetua. Abogo por un futuro donde la IA valore el potencial, no solo el pasado. #DerechoAEvolucionar <br> Ahora ustedes.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Ticket de Salida/Tweet de Aprendizaje ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 10. Puesta en común.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Compartan su máxima con un compañero. ¿En qué punto del espectro se ubican? ¿En la libertad total de las empresas o en la protección total del individuo? No hay respuesta fácil".</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: Ticket de Salida/Tweet de Aprendizaje ⏰ 1 minutos</h3>
+                            <p>Revisar diapositiva 11. Cierre de Misión.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Hoy no solo debatieron un caso, exploraron los límites de sus propios derechos. Entendieron que la lucha por una IA justa no es solo técnica, es legal y filosófica. Son la generación que definirá estas reglas. Tomen esa responsabilidad en serio. Misión completada. ✅"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
